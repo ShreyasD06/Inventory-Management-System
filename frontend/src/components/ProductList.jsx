@@ -19,6 +19,7 @@ function ProductList({ products, onEdit, onDelete }) {
           <th>Min Stock</th>
           <th>Status</th>
           <th>Actions</th>
+          <th>Created</th>
         </tr>
       </thead>
 
@@ -40,6 +41,10 @@ function ProductList({ products, onEdit, onDelete }) {
               <td>{product.quantity}</td>
 
               <td>{product.minStock}</td>
+
+                <td>
+                    {new Date(product.createdAt).toLocaleDateString("en-IN")}
+                </td>
 
               <td>
                 {isLowStock ? (
