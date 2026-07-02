@@ -1,25 +1,25 @@
 # 📦 Inventory Management System
 
-A full-stack Inventory Management System built using React, Node.js, Express.js and MongoDB.
+A full-stack **Inventory Management System** built using **React**, **Node.js**, **Express.js**, and **MongoDB Atlas**.
 
 ---
 
 ## 🚀 Features
 
-- Add Product
-- View Products
-- Update Product
-- Delete Product
-- Search Products by Name
-- Filter Products by Category
-- Highlight Low Stock Products
-- Dashboard Statistics
-- Inventory Value Calculation
-- Responsive UI
+- ➕ Add Product
+- 📋 View Products
+- ✏️ Update Product
+- 🗑️ Delete Product
+- 🔍 Search Products by Name
+- 📂 Filter Products by Category
+- ⚠️ Highlight Low Stock Products
+- 📊 Dashboard Statistics
+- 💰 Inventory Value Calculation
+- 📱 Responsive UI
 
 ---
 
-## 🛠 Tech Stack
+## 🛠️ Tech Stack
 
 ### Frontend
 - React
@@ -35,9 +35,9 @@ A full-stack Inventory Management System built using React, Node.js, Express.js 
 
 ---
 
-## Folder Structure
+## 📁 Folder Structure
 
-```
+```text
 Inventory-Management-System
 │
 ├── backend
@@ -53,38 +53,33 @@ Inventory-Management-System
 │   ├── package.json
 │   └── vite.config.js
 │
-└── README.md
+├── README.md
+└── .gitignore
 ```
 
 ---
 
-## REST API Endpoints
+## 📡 REST API Endpoints
 
-### Add Product
-
-POST /products
-
-### Get Products
-
-GET /products
-
-### Update Product
-
-PUT /products/:id
-
-### Delete Product
-
-DELETE /products/:id
-
-### Low Stock Products
-
-GET /products/low-stock
+| Method | Endpoint | Description |
+|--------|----------|-------------|
+| POST | `/products` | Add a Product |
+| GET | `/products` | Get All Products |
+| PUT | `/products/:id` | Update Product |
+| DELETE | `/products/:id` | Delete Product |
+| GET | `/products/low-stock` | Get Low Stock Products |
 
 ---
 
-## Installation
+## ⚙️ Installation
 
-### Backend
+### Clone the Repository
+
+```bash
+git clone https://github.com/ShreyasD06/Inventory-Management-System.git
+```
+
+### Backend Setup
 
 ```bash
 cd backend
@@ -92,7 +87,7 @@ npm install
 npm run dev
 ```
 
-### Frontend
+### Frontend Setup
 
 ```bash
 cd frontend
@@ -102,9 +97,9 @@ npm run dev
 
 ---
 
-## Environment Variables
+## 🔐 Environment Variables
 
-Create a `.env` file inside the backend folder:
+Create a `.env` file inside the **backend** folder.
 
 ```env
 MONGO_URI=your_mongodb_connection_string
@@ -113,7 +108,7 @@ PORT=5000
 
 ---
 
-## Future Improvements
+## ✨ Future Improvements
 
 - User Authentication
 - Product Images
@@ -124,6 +119,23 @@ PORT=5000
 
 ---
 
-## Author
+## 👨‍💻 Author
 
 **Shreyas D**
+
+---
+
+## 📌 Assignment Highlights
+
+This project was developed as part of a Full Stack Internship technical assignment.
+
+It demonstrates:
+
+- RESTful API development
+- MongoDB data modeling
+- React state management
+- CRUD operations
+- Search and filtering
+- Low stock detection
+- Clean UI design
+- Full-stack application development
